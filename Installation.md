@@ -1,4 +1,4 @@
-Assuming you've got the skeelz (required compilers):
+Assuming you've got the skeelz (e.g., required compilers and command line tools):
 
 ````
 git clone git@github.com:andycasey/new-oracle.git oracle
